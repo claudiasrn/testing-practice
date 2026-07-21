@@ -1,9 +1,9 @@
 export function reverseString(s) {
-    let reversedString = "";
+	let reversedString = "";
 
-    for (let i = s.length - 1; i >= 0; i--) {
-        reversedString = reversedString + s.charAt(i);
-    }
+	for (let i = s.length - 1; i >= 0; i--) {
+		reversedString = reversedString + s.charAt(i);
+	}
 
-    return reversedString;
+	return reversedString;
 }
