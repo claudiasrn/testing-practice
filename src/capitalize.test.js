@@ -5,13 +5,13 @@ test("First character capitalize", () => {
 });
 
 test("Already capitalized", () => {
-  expect(capitalize("Hello")).toBe("Hello");
+	expect(capitalize("Hello")).toBe("Hello");
 });
 
 test("Empty string", () => {
-  expect(capitalize("")).toBe("");
+	expect(capitalize("")).toBe("");
 });
 
 test("Single character", () => {
-  expect(capitalize("a")).toBe("A");
+	expect(capitalize("a")).toBe("A");
 });

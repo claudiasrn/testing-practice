@@ -5,13 +5,13 @@ test("String reversed", () => {
 });
 
 test("Empty string", () => {
-  expect(reverseString("")).toBe("");
+	expect(reverseString("")).toBe("");
 });
 
 test("Single character", () => {
-  expect(reverseString("a")).toBe("a");
+	expect(reverseString("a")).toBe("a");
 });
 
 test("String with spaces", () => {
-  expect(reverseString("hi there")).toBe("ereht ih");
+	expect(reverseString("hi there")).toBe("ereht ih");
 });
