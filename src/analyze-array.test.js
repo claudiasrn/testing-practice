@@ -8,3 +8,21 @@ test("Array analyzed", () => {
 		length: 6,
 	});
 });
+
+test("Single element array", () => {
+	expect(analyzeArray([5])).toEqual({
+		average: 5,
+		min: 5,
+		max: 5,
+		length: 1,
+	});
+});
+
+test("Array with negative numbers", () => {
+	expect(analyzeArray([-3, 5, -1, 8])).toEqual({
+		average: 2.25,
+		min: -3,
+		max: 8,
+		length: 4,
+	});
+});
